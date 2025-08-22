@@ -1,0 +1,21 @@
+
+Processing D:\Projects\Resources\Windows\Favorite Plus\Favorite Plus.ci 22.03.2010 03:28:56
+Log file: D:\Projects\Resources\Windows\Favorite Plus\Favorite Plus.log 
+Generating Sources... 
+Compiling Gentee Sources... 
+Build setup file: D:\Projects\samedcansin.com\Favorite Plus.exe 
+Adding temporary file(s) to EXE 
+C:\DOCUME~1\Coder\LOCALS~1\Temp\gentee00\english.lng 22.03.2010 03:28:58 3533  45.14%
+C:\Program Files\CreateInstall Free\res\logo\default - 1.bmp 05.11.2002 10:52:24 7308  52.50%
+C:\Program Files\CreateInstall Free\res\leftimg\install\install - 1.bmp 10.11.2002 10:56:02 20678  33.42%
+C:\Program Files\CreateInstall Free\res\leftimg\uninstall\uninstall - 1.bmp 10.11.2002 10:56:02 20678  28.17%
+Build setup file: C:\DOCUME~1\Coder\LOCALS~1\Temp\gentee00\uninstall.exe 
+Adding uninstall file(s) to EXE 
+Getting list of files 
+Packing files... 
+================================ 
+D:\Projects\Resources\Windows\Favorite Plus\bin\Release\favoriteplus.exe 22.03.2010 03:10:30 238080  24.57%
+================================ 
+All files: 1 [ 232KB => 57KB ] 
+File Size D:\Projects\samedcansin.com\Favorite Plus.exe: 187 KB 
+Finish Successful 22.03.2010 03:29:00

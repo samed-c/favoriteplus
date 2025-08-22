@@ -1,0 +1,42 @@
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.exe
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.xml
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.pdb
+E:\Plugin\explorer\FavoritePlus\favoriteplus.exe
+E:\Plugin\explorer\FavoritePlus\favoriteplus.pdb
+E:\Plugin\explorer\FavoritePlus\favoriteplus.xml
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\ResolveAssemblyReference.cache
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.editor.resources
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.main.resources
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.SEARCH.resources
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.transform.resources
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.Resources.resources
+E:\Projects\Favorite Plus\WindowsApplication2\obj\Release\WindowsApplication2.vbproj.GenerateResource.Cache
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.exe
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.xml
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.pdb
+D:\Plugin\explorer\FavoritePlus\favoriteplus.exe
+D:\Plugin\explorer\FavoritePlus\favoriteplus.pdb
+D:\Plugin\explorer\FavoritePlus\favoriteplus.xml
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\ResolveAssemblyReference.cache
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.editor.resources
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.main.resources
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.SEARCH.resources
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.transform.resources
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.Resources.resources
+D:\Projects\Favorite Plus\WindowsApplication2\obj\Release\WindowsApplication2.vbproj.GenerateResource.Cache
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.exe
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.xml
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Release\favoriteplus.pdb
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\bin\Debug\favoriteplus.exe
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\bin\Debug\favoriteplus.pdb
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\bin\Debug\favoriteplus.xml
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\ResolveAssemblyReference.cache
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\favoriteplus.editor.resources
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\favoriteplus.main.resources
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\favoriteplus.SEARCH.resources
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\favoriteplus.transform.resources
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\favoriteplus.Resources.resources
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\WindowsApplication2.vbproj.GenerateResource.Cache
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\favoriteplus.exe
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\favoriteplus.xml
+D:\Projects\Windows\Favorite Plus\WindowsApplication2\obj\Debug\favoriteplus.pdb
